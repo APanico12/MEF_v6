@@ -1,0 +1,39 @@
+# Central configuration of the v6 pipeline.
+paths:
+  raw: data/raw
+  processed: data/processed
+  output: output
+
+sample:
+  start: "2019-01-01"
+  end: "2025-12-31"
+
+regions:
+  US48: data/raw/Region_US48.xlsx
+  PJM: data/raw/ISO/PJM.xlsx
+  MISO: data/raw/ISO/MISO.xlsx
+  ERCO: data/raw/ISO/ERCO.xlsx
+  CISO: data/raw/ISO/CISO.xlsx      # gas-only placebo region
+
+prices:
+  henry_hub_daily: data/raw/RNGWHHDd.xls
+
+model:
+  k_regimes: 2
+  y_lags: [1, 2, 24]                # lags of y entered as (non-switching) exog -> MSI-ARX
+  switching_variance: false         # MSIH reported as robustness
+  search_reps: 50
+  cov_type: robust
+
+
+units:
+  emissions: "metric t CO2 / h"     # EIA 'CO2 Emissions Generated' is metric tons
+  generation: "MWh / h"
+  mef: "t CO2 / MWh"                # lbs/kWh = t/MWh * 2.20462
+  lbs_per_kwh_per_t_per_mwh: 2.20462
+
+physical_bounds_t_per_mwh:          # from the emissions identity (finding F1); verify in identity.py
+  gas: 0.41
+  coal: 1.03
+
+rscript: "Rscript"   # optional: R with NTS and fNonlinear, used only by scripts/03 for the nonlinearity tests

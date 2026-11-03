@@ -1,0 +1,189 @@
+{
+ "MISO": {
+  "n": 61344,
+  "spike_share": 0.0027549556598852375,
+  "kurtosis": 1.3251982588574513,
+  "clustering": 0.1893491124260355,
+  "states": {
+   "MSIH $K=2$: high-variance state": {
+    "hours": 0.3998761085028691,
+    "spell": 10.372093023255815,
+    "spike_in_state": 0.0043212392988177745,
+    "lift": 1.5685331570809322,
+    "spikes_captured": 0.6272189349112426
+   },
+   "MSIH $K=3$: highest-variance state": {
+    "hours": 0.2667090505998957,
+    "spell": 6.8456066945606695,
+    "spike_in_state": 0.006478821587922499,
+    "lift": 2.351697227748626,
+    "spikes_captured": 0.6272189349112426
+   },
+   "Main model: High-MEF regime": {
+    "hours": 0.612708659363589,
+    "spell": 15.094779116465864,
+    "spike_in_state": 0.001729367317618262,
+    "lift": 0.6277296374673057,
+    "spikes_captured": 0.38461538461538464
+   },
+   "Main model: Low-MEF regime": {
+    "hours": 0.3872913406364111,
+    "spell": 9.545198875050222,
+    "spike_in_state": 0.0043774728512501054,
+    "lift": 1.5889449383851268,
+    "spikes_captured": 0.6153846153846154
+   }
+  }
+ },
+ "PJM": {
+  "n": 61344,
+  "spike_share": 0.01556794470526865,
+  "kurtosis": 19.433513887780446,
+  "clustering": 0.506806282722513,
+  "states": {
+   "MSIH $K=2$: high-variance state": {
+    "hours": 0.26299230568596765,
+    "spell": 5.195813204508856,
+    "spike_in_state": 0.05150932870513854,
+    "lift": 3.308678806374888,
+    "spikes_captured": 0.8701570680628272
+   },
+   "MSIH $K=3$: highest-variance state": {
+    "hours": 0.04451943140323422,
+    "spell": 2.0007326007326007,
+    "spike_in_state": 0.30684730867813986,
+    "lift": 19.7102003178553,
+    "spikes_captured": 0.8774869109947644
+   },
+   "Main model: High-MEF regime": {
+    "hours": 0.2442781690140845,
+    "spell": 7.661042944785276,
+    "spike_in_state": 0.04064064064064064,
+    "lift": 2.6105334654025754,
+    "spikes_captured": 0.6376963350785341
+   },
+   "Main model: Low-MEF regime": {
+    "hours": 0.7557218309859155,
+    "spell": 23.68880940214614,
+    "spike_in_state": 0.007463491447183934,
+    "lift": 0.47941405166078666,
+    "spikes_captured": 0.362303664921466
+   }
+  }
+ },
+ "ERCO": {
+  "n": 61344,
+  "spike_share": 0.006846635367762128,
+  "kurtosis": 4.074711962821677,
+  "clustering": 0.1357142857142857,
+  "states": {
+   "MSIH $K=2$: high-variance state": {
+    "hours": 0.5338093375065206,
+    "spell": 8.422325102880658,
+    "spike_in_state": 0.011176937641238624,
+    "lift": 1.632471577771767,
+    "spikes_captured": 0.8714285714285714
+   },
+   "MSIH $K=3$: highest-variance state": {
+    "hours": 0.3363980177360459,
+    "spell": 5.357217030114226,
+    "spike_in_state": 0.016669897266912193,
+    "lift": 2.4347575665272894,
+    "spikes_captured": 0.819047619047619
+   },
+   "Main model: High-MEF regime": {
+    "hours": 0.3834278821074596,
+    "spell": 5.932156368221942,
+    "spike_in_state": 0.014370137324093363,
+    "lift": 2.098861200021865,
+    "spikes_captured": 0.8047619047619048
+   },
+   "Main model: Low-MEF regime": {
+    "hours": 0.6165721178925404,
+    "spell": 9.54162462159435,
+    "spike_in_state": 0.002167993020120033,
+    "lift": 0.31665086625296024,
+    "spikes_captured": 0.19523809523809524
+   }
+  }
+ },
+ "US48": {
+  "n": 61344,
+  "spike_share": 0.006292383933229004,
+  "kurtosis": 12.54767455733411,
+  "clustering": 0.3238341968911917,
+  "states": {
+   "MSIH $K=2$: high-variance state": {
+    "hours": 0.05873435054773083,
+    "spell": 2.3845135671740567,
+    "spike_in_state": 0.10713294476824868,
+    "lift": 17.02581182348043,
+    "spikes_captured": 1.0
+   },
+   "MSIH $K=3$: highest-variance state": {
+    "hours": 0.01985524256651017,
+    "spell": 1.9967213114754099,
+    "spike_in_state": 0.30295566502463056,
+    "lift": 48.1464049618418,
+    "spikes_captured": 0.9559585492227979
+   },
+   "MSI $K=3$: shortest-lived state": {
+    "hours": 0.04632889932185707,
+    "spell": 1.7896725440806045,
+    "spike_in_state": 0.07635467980295567,
+    "lift": 12.134459787130861,
+    "spikes_captured": 0.5621761658031088
+   },
+   "Main model: High-MEF regime": {
+    "hours": 0.5431664058424622,
+    "spell": 11.521438450899032,
+    "spike_in_state": 0.007262905162064826,
+    "lift": 1.1542374462738463,
+    "spikes_captured": 0.6269430051813472
+   },
+   "Main model: Low-MEF regime": {
+    "hours": 0.4568335941575378,
+    "spell": 9.690179806362378,
+    "spike_in_state": 0.005138452754781616,
+    "lift": 0.8166146263972109,
+    "spikes_captured": 0.37305699481865284
+   }
+  }
+ },
+ "CISO": {
+  "n": 61344,
+  "spike_share": 0.024680490349504435,
+  "kurtosis": 10.865390605061888,
+  "clustering": 0.5680317040951123,
+  "states": {
+   "MSIH $K=2$: high-variance state": {
+    "hours": 0.10480242566510173,
+    "spell": 2.304301075268817,
+    "spike_in_state": 0.23549541141701663,
+    "lift": 9.541763882407839,
+    "spikes_captured": 1.0
+   },
+   "MSIH $K=3$: highest-variance state": {
+    "hours": 0.06620044340114763,
+    "spell": 1.9955773955773957,
+    "spike_in_state": 0.34892883526225066,
+    "lift": 14.137840469172723,
+    "spikes_captured": 0.9359313077939234
+   },
+   "Main model: High-MEF regime": {
+    "hours": 0.2724308815858112,
+    "spell": 95.49714285714286,
+    "spike_in_state": 0.04523695548109143,
+    "lift": 1.832903432649982,
+    "spikes_captured": 0.49933949801849403
+   },
+   "Main model: Low-MEF regime": {
+    "hours": 0.7275691184141888,
+    "spell": 255.04,
+    "spike_in_state": 0.016983330345940132,
+    "lift": 0.688127752140919,
+    "spikes_captured": 0.5006605019815059
+   }
+  }
+ }
+}

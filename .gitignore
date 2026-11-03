@@ -1,0 +1,21 @@
+# manuscript and Online Supplement: not part of the repository
+paper/
+
+# editor and assistant settings
+.claude/
+.github/skills/
+.vscode/
+
+# Python, test and build caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# logs
+*.log
+
+# files not used by the final paper, kept locally
+_archive/
